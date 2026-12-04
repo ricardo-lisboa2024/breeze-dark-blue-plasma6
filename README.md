@@ -1,5 +1,8 @@
 # Breeze Dark Blue (KDE Plasma 6)
 
+![Preview do Breeze Dark Blue](Dark_Blue_style.png)
+![Preview do Breeze Dark Blue](Dark_Blue_collor.png)
+
 Script simples e nativo para configurar o estilo do plasma 6 com um painel azul escuro estilo Windows e o esquema de cores correspondente, mantendo janelas neutras (*Breeze Light*) e pastas com alto contraste — sem precisar instalar widgets ou aplicativos de terceiros.
 
 ## O que este script faz
