@@ -3,7 +3,7 @@
 ![Preview do Breeze Dark Blue](Dark_Blue_style.png)
 ![Preview do Breeze Dark Blue](Dark_Blue_collor.png)
 
-Script simples e nativo para configurar o estilo do plasma 6 com um painel azul escuro e o esquema de cores correspondente, mantendo janelas neutras (*Breeze Light*) e pastas com alto contraste — sem precisar instalar widgets ou aplicativos de terceiros.
+Script simples e nativo, criado com a ajuda do Google Gemini, para configurar o estilo do plasma 6 com um painel azul escuro e o esquema de cores correspondente, mantendo janelas neutras (*Breeze Light*) e pastas com alto contraste — sem precisar instalar widgets ou aplicativos de terceiros.
 
 ## O que este script faz
 - Cria uma cópia local segura do tema `breeze-dark` em `~/.local/share/plasma/desktoptheme/` com painel azul escuro (`#10253F`).
